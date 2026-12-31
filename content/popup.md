@@ -1,5 +1,5 @@
 ---
 active: true
-title: 24. až 26.12. -  ZAVŘENO
+title: "31. 12. 2026  a 1. 1. 2027 - ZAVŘENO "
 ---
-![Emaily a telefonáty budeme vyřizovat od 28.12., dle standartní ordinační doby.]()
+![Emaily a telefonáty budeme vyřizovat dle standartní ordinační doby.]()
